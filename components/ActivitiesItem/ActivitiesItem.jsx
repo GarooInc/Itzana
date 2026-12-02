@@ -19,7 +19,7 @@ const ActivitiesItem = () => {
         const fetchData = async () => {
             try {
                 const records = await pb.collection('Activities_Calendar').getFullList({
-                    sort: '-created',
+                    sort: 'order,created',
                 });
                 console.log(records)
                 setActivities(records);
